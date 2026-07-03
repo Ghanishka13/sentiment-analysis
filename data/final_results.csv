@@ -1,0 +1,51 @@
+review_text,rating,true_sentiment,cleaned_text,vader_sentiment,vader_score,transformer_sentiment,transformer_confidence,transformer_final,has_contrast
+Absolutely love these boAt earphones! The bass is incredible and they fit perfectly.,5,positive,absolutely love boat earphones bass incredible fit perfectly,positive,0.9097,positive,0.9998849630355835,positive,False
+Best budget earphones in India. Sound quality is top notch for the price.,5,positive,best budget earphones india sound quality top notch price,positive,0.7184,positive,0.9996060729026794,positive,False
+Been using boAt Airdopes for 3 months now. Battery lasts all day. Highly recommend!,5,positive,using boat airdopes months battery lasts day highly recommend,positive,0.474,positive,0.9991011619567871,positive,False
+"Great product! Clear sound, good mic quality, and stylish design. Worth every rupee.",5,positive,great product clear sound good mic quality stylish design worth every rupee,positive,0.8955,positive,0.9998762607574463,positive,False
+Amazing earphones at this price range. The noise cancellation works really well.,5,positive,amazing earphones price range noise cancellation works really well,positive,0.7346,positive,0.9997115731239319,positive,False
+Super fast delivery and the product quality is excellent. Very happy with boAt.,5,positive,super fast delivery product quality excellent happy boat,positive,0.9117,positive,0.9998792409896851,positive,False
+boAt Rockerz headphones are fantastic. Deep bass and very comfortable to wear.,5,positive,boat rockerz headphones fantastic deep bass comfortable wear,positive,0.8016,positive,0.9997377991676331,positive,False
+Totally worth the money. Good build quality and the sound is crystal clear.,5,positive,totally worth money good build quality sound crystal clear,positive,0.7713,positive,0.9998792409896851,positive,False
+Love the design and the sound. My friends also bought it after seeing mine!,5,positive,love design sound friends also bought seeing mine,positive,0.8221,positive,0.9998615980148315,positive,False
+Five stars! The earphones pair instantly and the connection is very stable.,5,positive,five stars earphones pair instantly connection stable,positive,0.4186,positive,0.9997454285621643,positive,False
+Brilliant product. I use it for gym and calls. Works perfectly for both.,5,positive,brilliant product use gym calls works perfectly,positive,0.8402,positive,0.9998655319213867,positive,False
+Sound is very clear and the battery backup is really good. Great buy!,5,positive,sound clear battery backup really good great buy,positive,0.8947,positive,0.9998049139976501,positive,False
+The touch controls are smooth and the sound profile is excellent for music lovers.,5,positive,touch controls smooth sound profile excellent music lovers,positive,0.7964,positive,0.9998726844787598,positive,False
+boAt never disappoints. Premium feel at an affordable price. Strongly recommend.,5,positive,boat never disappoints premium feel affordable price strongly recommend,positive,0.6988,positive,0.9998168349266052,positive,False
+"Perfect for daily use. Comfortable, good sound, and long battery life.",5,positive,perfect daily use comfortable good sound long battery life,positive,0.872,positive,0.9998558759689331,positive,False
+Really impressed with the audio quality. The lows and highs are both excellent.,4,positive,really impressed audio quality lows highs excellent,positive,0.7425,positive,0.9998618364334106,positive,False
+"Quick pairing, good range, and superb bass. Exactly what I was looking for.",4,positive,quick pairing good range superb bass exactly looking,positive,0.7906,positive,0.9998459815979004,positive,False
+Excellent value for money. Build quality is solid and earphones look premium.,4,positive,excellent value money build quality solid earphones look premium,positive,0.7717,positive,0.9997836947441101,positive,False
+Stopped working after just 2 weeks. Very poor quality. Total waste of money.,1,negative,stopped working weeks poor quality total waste money,negative,-0.796,negative,0.9998137354850769,negative,False
+One side stopped working within a month. Very disappointed with boAt quality.,1,negative,one side stopped working within month disappointed boat quality,negative,-0.6478,negative,0.9997013211250305,negative,False
+The charging case broke on its own. Customer care was not helpful at all.,1,negative,charging case broke customer care helpful,negative,-0.234,negative,0.9997437596321106,negative,False
+Worst earphones I have ever bought. Sound cuts in and out randomly.,1,negative,worst earphones ever bought sound cuts randomly,negative,-0.743,negative,0.9995254278182983,negative,False
+Fake product delivered. Looks nothing like the pictures shown online.,1,negative,fake product delivered looks nothing like pictures shown online,negative,-0.6381,negative,0.9995794892311096,negative,False
+Battery drains in 2 hours even though they claim 6 hours. Completely false advertising.,2,negative,battery drains hours even though claim hours completely false advertising,neutral,0.0,negative,0.9984081387519836,negative,False
+Mic quality is terrible. People on calls cannot hear me properly.,2,negative,mic quality terrible people calls cannot hear properly,negative,-0.4767,negative,0.9997394680976868,negative,False
+Returned the product. Built quality is extremely poor. Not recommended.,1,negative,returned product built quality extremely poor recommended,negative,-0.6427,negative,0.9997971653938293,negative,False
+Received a defective unit. One earbud had no sound from day 1.,1,negative,received defective unit one earbud sound day,negative,-0.6249,negative,0.999731719493866,negative,False
+The touch controls are way too sensitive. Keeps pausing songs accidentally.,2,negative,touch controls way sensitive keeps pausing songs accidentally,negative,-0.34,negative,0.9994131326675415,negative,False
+Very uncomfortable after 30 minutes. Hurts the ears badly.,2,negative,uncomfortable minutes hurts ears badly,negative,-0.8439,negative,0.9996895790100098,negative,False
+Connection keeps dropping every few minutes. Useless for calls or music.,2,negative,connection keeps dropping every minutes useless calls music,negative,-0.4215,negative,0.9997453093528748,negative,False
+Do not buy. The product looks good but performance is very disappointing.,1,negative,buy product looks good performance disappointing,negative,-0.5844,negative,0.9979490637779236,negative,True
+Already replaced once and the second one also stopped working. Never buying boAt again.,1,negative,already replaced second one also stopped working never buying boat,negative,-0.2263,negative,0.9996887445449829,negative,False
+Audio quality is very poor compared to what was advertised. Waste of money.,2,negative,audio quality poor compared advertised waste money,negative,-0.7346,negative,0.9998188614845276,negative,False
+The earphones fell apart in 3 weeks. Plastic quality is very cheap.,1,negative,earphones fell apart weeks plastic quality cheap,neutral,0.0,negative,0.9997535347938538,negative,False
+Okay product. Nothing special but gets the job done for the price.,3,neutral,okay product nothing special gets job done price,neutral,-0.0462,positive,0.9833481907844543,positive,True
+Average quality. Sound is decent but not great. Expected a bit better.,3,neutral,average quality sound decent great expected bit better,negative,-0.1508,negative,0.9608234167098999,negative,True
+It is okay. Not bad but not amazing either. Average experience overall.,3,neutral,okay bad amazing either average experience overall,negative,-0.4084,positive,0.9962043166160583,positive,True
+Decent earphones for casual listening. Do not expect audiophile quality.,3,neutral,decent earphones casual listening expect audiophile quality,positive,0.2023,positive,0.9987323880195618,positive,False
+"Build quality is okay. Sound is acceptable. Not the best, not the worst.",3,neutral,build quality okay sound acceptable best worst,positive,0.4812,positive,0.9989643096923828,positive,False
+Mixed feelings. Sound is good but mic quality is below average.,3,neutral,mixed feelings sound good mic quality average,positive,0.2382,negative,0.9965433478355408,negative,True
+For this price it is okay. But there are better options available now.,3,neutral,price okay better options available,positive,0.6486,positive,0.9653413891792297,positive,True
+Works fine but nothing extraordinary. Just an average pair of earphones.,3,neutral,works fine nothing extraordinary average pair earphones,positive,0.1027,negative,0.981361448764801,negative,True
+Good bass but treble is a bit harsh. Overall an average product.,3,neutral,good bass treble bit harsh overall average product,negative,-0.4404,negative,0.8566023111343384,negative,True
+Not bad but not great either. The fit could be better.,3,neutral,bad great either fit could better,positive,0.555,negative,0.9972096085548401,negative,True
+"Average product. Does what it is supposed to do, nothing more.",3,neutral,average product supposed nothing,neutral,0.0,negative,0.9977145195007324,negative,False
+Okay for the price. The sound could be better but build quality is decent.,3,neutral,okay price sound could better build quality decent,positive,0.34,positive,0.9997151494026184,positive,True
+"Satisfactory product. Some features work well, others are disappointing.",3,neutral,satisfactory product features work well others disappointing,positive,0.1027,negative,0.9371246099472046,negative,False
+Not bad for occasional use but not suitable for serious music listening.,3,neutral,bad occasional use suitable serious music listening,positive,0.3089,negative,0.9996261596679688,negative,True
+Decent product overall. Some pros and some cons. Average experience.,3,neutral,decent product overall pros cons average experience,neutral,0.0,positive,0.999734103679657,positive,False
+Reasonable quality for the cost. Not the best option but acceptable.,3,neutral,reasonable quality cost best option acceptable,positive,0.194,positive,0.9983872175216675,positive,True
